@@ -24,8 +24,8 @@ github.com/google/pprof v0.0.0-20261016150608-1facf8f91b50 h1:PlNWJRxu5APSV0pWqf
 github.com/google/pprof v0.0.0-20261016150608-1facf8f91b50/go.mod h1:yUo1AMMpsPIDFGuwDK8nLcf8+vvAd5l2O6JDZ6hpwrM=
 github.com/larsartmann/go-branded-id v0.7.1 h1:w68pg/t74AM8PsTVVw7VkL3vq2C70zLH1jFxJCJwLPk=
 github.com/larsartmann/go-branded-id v0.7.1/go.mod h1:gM5FhB6d23qZO8hIU/rHpUnm/6dwKy9UGMhgvXDqNsc=
-github.com/larsartmann/go-compliance v0.1.0 h1:jr6vs0Zp8nWc8kPC3kRej0xlzAiayLwIEMbm60UEavc=
-github.com/larsartmann/go-compliance v0.1.0/go.mod h1:ZLDg9tUbY8wrpSC0Z0WlmVnti5knE/hZnsWbgTP6ANA=
+github.com/larsartmann/go-compliance v0.2.0 h1:6Z2Mr+W4VZwdKwTbrnPP9YIlFXrzY06MZw7QbWXopQI=
+github.com/larsartmann/go-compliance v0.2.0/go.mod h1:ZLDg9tUbY8wrpSC0Z0WlmVnti5knE/hZnsWbgTP6ANA=
 github.com/larsartmann/go-error-family v0.12.0 h1:HEtocvwaPe9udDusqDqV0pxN9Wx98KHQBK0MEHZupzg=
 github.com/larsartmann/go-error-family v0.12.0/go.mod h1:gB43rKC69SoPilihuze43OFqKYMGQxDNUi/25PF9MgE=
 github.com/larsartmann/go-finding v1.15.1 h1:oL3EixoLh7rnmTNgnoJaoZVgKtRwmAJdknDZEomw31g=
