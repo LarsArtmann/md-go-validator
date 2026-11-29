@@ -3,14 +3,14 @@ module github.com/larsartmann/md-go-validator
 go 1.27
 
 require (
-	github.com/bmatcuk/doublestar/v4 v4.10.4
+	github.com/bmatcuk/doublestar/v4 v4.10.7
 	github.com/go-faster/yaml v0.4.6
 	github.com/larsartmann/go-compliance v0.2.0
-	github.com/larsartmann/go-finding v1.15.1
+	github.com/larsartmann/go-finding v1.16.0
 	github.com/larsartmann/go-output v0.38.7
 	github.com/larsartmann/go-output/delimited v0.38.7
 	github.com/larsartmann/go-output/serialization v0.38.7
-	github.com/odvcencio/gotreesitter v0.56.0
+	github.com/odvcencio/gotreesitter v0.58.0
 )
 
 require (
