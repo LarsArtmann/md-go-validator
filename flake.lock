@@ -23,16 +23,16 @@
     "go-finding-src": {
       "flake": false,
       "locked": {
-        "lastModified": 1791155944,
-        "narHash": "sha256-OozbIQ2QkR8nkn27ctce1+0b+Da1Yle9yNSoFc4ze7k=",
+        "lastModified": 1795373463,
+        "narHash": "sha256-MBTRe9iaieoS/hlHiE5FeyZfrJ88ZUNPVZaJ8Nqvsak=",
         "owner": "LarsArtmann",
         "repo": "go-finding",
-        "rev": "a3d22d107ae77ab5a963cbcccd47a6e8a1cc0818",
+        "rev": "5f568e058a15221ac198d378a1d907231451edf0",
         "type": "github"
       },
       "original": {
         "owner": "LarsArtmann",
-        "ref": "v1.14.0",
+        "ref": "v1.16.0",
         "repo": "go-finding",
         "type": "github"
       }

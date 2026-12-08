@@ -15,7 +15,7 @@
     };
 
     go-finding-src = {
-      url = "github:LarsArtmann/go-finding?ref=v1.14.0";
+      url = "github:LarsArtmann/go-finding?ref=v1.16.0";
       flake = false;
     };
   };
